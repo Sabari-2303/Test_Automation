@@ -1,0 +1,122 @@
+-------------------------------------------------------------------------------
+Test set: TestSuite
+-------------------------------------------------------------------------------
+Tests run: 4, Failures: 4, Errors: 0, Skipped: 0, Time elapsed: 1.793 s <<< FAILURE! - in TestSuite
+runScenario(testrunner)  Time elapsed: 0.169 s  <<< FAILURE!
+io.cucumber.testng.UndefinedStepException: 
+The step 'User enter valid First Name "Durga" and enter valid last name "Daniel"' and 4 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("User enter valid First Name {string} and enter valid last name {string}")
+public void user_enter_valid_first_name_and_enter_valid_last_name(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("select valid dob and select valid country")
+public void select_valid_dob_and_select_valid_country() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("enter valid zipcode {string} and select valid occupation and select valid hobbies")
+public void enter_valid_zipcode_and_select_valid_occupation_and_select_valid_hobbies(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("click next with valid insurant data")
+public void click_next_with_valid_insurant_data() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("System navigates to next product data module")
+public void system_navigates_to_next_product_data_module() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+runScenario(testrunner)  Time elapsed: 0.019 s  <<< FAILURE!
+io.cucumber.testng.UndefinedStepException: 
+The step 'User enter invalid First Name "1234" and enter invalid last name "@#$%"' and 4 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("User enter invalid First Name {string} and enter invalid last name {string}")
+public void user_enter_invalid_first_name_and_enter_invalid_last_name(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("select invalid dob and select invalid country")
+public void select_invalid_dob_and_select_invalid_country() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("enter invalid zipcode {string} and select invalid occupation and select invalid hobbies")
+public void enter_invalid_zipcode_and_select_invalid_occupation_and_select_invalid_hobbies(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("click next with invalid insurant data")
+public void click_next_with_invalid_insurant_data() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("System display error message for insurance data")
+public void system_display_error_message_for_insurance_data() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+runScenario(testrunner)  Time elapsed: 0.021 s  <<< FAILURE!
+io.cucumber.testng.UndefinedStepException: 
+The step 'User select valid start data and select valid insurance sum' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("User select valid start data and select valid insurance sum")
+public void user_select_valid_start_data_and_select_valid_insurance_sum() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("select valid Damage Insurance and select valid Optional Products")
+public void select_valid_damage_insurance_and_select_valid_optional_products() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("click next with valid product data")
+public void click_next_with_valid_product_data() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("System navigates to next price option module")
+public void system_navigates_to_next_price_option_module() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+runScenario(testrunner)  Time elapsed: 0.02 s  <<< FAILURE!
+io.cucumber.testng.UndefinedStepException: 
+The step 'User select invalid start data and select valid insurance sum' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("User select invalid start data and select valid insurance sum")
+public void user_select_invalid_start_data_and_select_valid_insurance_sum() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("select invalid Damage Insurance and select invalid Optional Products")
+public void select_invalid_damage_insurance_and_select_invalid_optional_products() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("click next with invalid product data")
+public void click_next_with_invalid_product_data() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("System display error message for product data")
+public void system_display_error_message_for_product_data() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
